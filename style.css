@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+/* IMAGE */
+.hero-image {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+/* TEXT ON TOP OF IMAGE */
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* TITLE */
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.buttons button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.admin-btn {
+    background: #e3e7f0;
+    color: white;
+}
+
+.student-btn {
+    background: #1cc88a;
+    color: white;
+}
+
+.buttons button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
